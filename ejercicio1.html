@@ -1,0 +1,37 @@
+<!-- Crear una página web básica  que tenga lo siguiente:
+un título principal, una imagen estilo logo o banner, un párrafo descriptivo, 
+un formulario con:
+1) nombre
+2) correo
+3) comentario
+4) botón de envío
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos.css">
+        <title>Ejercicio 1</title>
+    </head>
+    <body>
+        <h1>Bienvenido a mi página web</h1>
+        <img src="imagenes/logo.jpg" alt="Logo de INACAP" width="400"/>
+        <p>Esta es una página web básica creada como ejercicio.</p>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <br/>
+            <input type="text" id="nombre" name="nombre" required>
+            <br/>
+            <label for="email">Correo electrónico:</label>
+            <br/>
+            <input type="email" id="email" name="email" required>
+            <br/>
+            <label for="comentario">Comentario:</label>
+            <br/>
+            <textarea id="comentario" name="comentario" rows="4" cols="50" required></textarea>
+            <br/>
+            <button type="submit">Enviar</button>
+        </form>
+    </body>
